@@ -2,8 +2,6 @@
 
 只分析口播/文案/时间戳/元数据，不做抽帧。
 """
-import json
-import re
 
 from . import util
 from . import personas as personas_mod
@@ -23,7 +21,6 @@ def _transcript_with_time(transcript):
 
 
 def analyze(ref, transcript, use_llm=True):
-    text = (transcript or {}).get("text") or ""
     timed = _transcript_with_time(transcript)
     b = None
     if use_llm:

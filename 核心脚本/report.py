@@ -16,12 +16,18 @@ import os
 import sys
 from datetime import datetime
 
-import db
-from analytics import (PLATFORM_LABEL, fmt_num, fmt_delta, fmt_pct, fmt_ratio,
-                       today_str, clean_title)
-from analytics import growth, hits, bench
-
 HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+# 直接 `python 核心脚本/report.py` 也能跑：脚本目录与仓库根同时进 sys.path
+for _path in (HERE, ROOT):
+    if _path not in sys.path:
+        sys.path.insert(0, _path)
+
+import db  # noqa: E402
+from analytics import (PLATFORM_LABEL, fmt_num, fmt_delta, fmt_pct, fmt_ratio,
+                       today_str, clean_title)  # noqa: E402
+from analytics import growth, hits, bench  # noqa: E402
+
 OUT = os.path.join(HERE, "out", "weekly_report.md")
 
 

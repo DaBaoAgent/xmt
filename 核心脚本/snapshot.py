@@ -24,7 +24,11 @@ import argparse
 import traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
+ROOT = os.path.dirname(HERE)
+# 核心脚本/ 与仓库根同时进 sys.path：`import db` 与 `from analytics import ...` 都能解析
+for _path in (HERE, ROOT):
+    if _path not in sys.path:
+        sys.path.insert(0, _path)
 
 import db  # noqa: E402
 
@@ -69,7 +73,8 @@ def main():
         else:
             rx = rs = (0, 0)
         # 兜底：若日后恢复 cookie 采集，仍然执行
-        b = collect_xhs.run(target=TARGET, headed=args.headed) if collect_xhs.available() else (0, 0)
+        if collect_xhs.available():
+            collect_xhs.run(target=TARGET, headed=args.headed)
         return (f"抖音 {a[0]}/{a[1]}，小红书 {rx[0]}/{rx[1]}（RedFox），"
                 f"视频号 {rs[0]}/{rs[1]}（RedFox）")
     _step("自有账号采集", own, results)

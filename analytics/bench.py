@@ -21,8 +21,8 @@ import sys
 from datetime import timedelta
 
 import db
-from analytics import (PLATFORM_LABEL, fmt_num, fmt_delta, fmt_ratio,
-                       render_table, parse_date, date_str, work_dt)
+from analytics import (PLATFORM_LABEL, fmt_num, fmt_ratio,
+                       render_table, parse_date, work_dt)
 
 _KIND_LABEL = {"own": "自有", "rival": "对标"}
 _FREQ_DAYS = 30

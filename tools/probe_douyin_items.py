@@ -3,7 +3,6 @@
 import io
 import json
 import os
-import re
 import sys
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")

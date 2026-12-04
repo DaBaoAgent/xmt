@@ -4,7 +4,6 @@
 cookie 文件优先 config/xhs_cookie.txt，其次项目根 小红书cookie.txt（原始 header 串）。
 """
 import os
-import sys
 import json
 import time
 import random

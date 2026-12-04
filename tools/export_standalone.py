@@ -19,8 +19,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
 
-from scriptgen import store  # noqa: E402
-from scriptgen import pipeline  # noqa: E402
 
 DB = os.path.join(ROOT, "data", "xmt.db")
 OUT_DIR = os.path.join(ROOT, "稿子")

@@ -10,7 +10,6 @@ import re
 import json
 
 from . import util
-from .company_kb import CompanyKB, CompanyKBError
 
 CATEGORY_HINTS = [
     ("老年代步车", ["代步车", "老年代步", "四轮", "买菜", "遛弯", "公园", "代步"]),

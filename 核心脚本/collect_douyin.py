@@ -2,10 +2,7 @@
 抓取：粉丝数 / 总获赞 / 作品总数 / 最近 N 条作品(发布时间、标题、类型、单条点赞等)。
 """
 import os
-import re
-import sys
 import json
-import time
 import argparse
 import warnings
 from datetime import datetime

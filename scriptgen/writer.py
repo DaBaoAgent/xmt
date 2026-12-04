@@ -285,7 +285,6 @@ def _llm_fix(out, findings, account_id, persona, brief, duration, cmin, cmax):
 def _rule_generate(account_id, persona, ref, breakdown, brief, duration):
     title = (ref or {}).get("title") or "辅具怎么选"
     category = brief.get("category") or (breakdown.get("product_category") or "辅具")
-    model = brief.get("model")
     product_name = brief.get("name") or category
     cta_map = (breakdown.get("cta") or {}).get("mapping") or "到苏州阳光大厦展厅试一圈"
     facts = brief.get("facts") or []

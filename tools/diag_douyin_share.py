@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 """抓抖音分享页渲染后的数据（hook API 响应 + DOM 文本）。"""
 import io
-import json
 import os
 import re
 import sys

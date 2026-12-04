@@ -1,5 +1,4 @@
 """编排：链接 → 提取 → 入库 → 拆解 → 判号/选品 → 逐字稿 → 审核/同步。"""
-import os
 import re
 import sys
 import json
@@ -12,7 +11,7 @@ from . import products
 from . import personas
 from . import writer
 from . import render
-from .company_kb import CompanyKB, CompanyKBError
+from .company_kb import CompanyKB
 
 
 def _kb():
@@ -517,7 +516,7 @@ def sync(codes, dry_run=False):
             try:
                 r = kb.write("marketing", title, content,
                              doc_id=doc_id, tags=["口播脚本", "对标的拆解", "scriptgen"])
-            except Exception as e1:
+            except Exception:
                 try:
                     r = kb.write("marketing", title, content,
                                  tags=["口播脚本", "对标的拆解", "scriptgen"])

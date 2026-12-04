@@ -2,7 +2,6 @@
 
 所有金额单位：元。不引入第三方库。
 """
-import re
 from collections import defaultdict
 
 from . import parse

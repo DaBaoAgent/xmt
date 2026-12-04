@@ -164,7 +164,6 @@ def build():
         ref = reference_of(con, r)
         bj = b.get("breakdown_json") or "{}"
         structure = _keep_md_lines(b.get("summary_md") or "")
-        selling = _text_lines(_json_field(bj, "selling_points", "sellingPoints"))
         pace = _flat(_json_field(bj, "pace", "rhythm"))
         cta = _cta_text(_json_field(bj, "cta", "cta_text", "call_to_action"))
         platform = {"douyin": "抖音", "channels": "视频号",

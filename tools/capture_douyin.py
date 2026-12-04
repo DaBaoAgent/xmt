@@ -11,7 +11,6 @@ import io
 import os
 import re
 import sys
-import json
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 

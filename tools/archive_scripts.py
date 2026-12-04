@@ -19,7 +19,6 @@ import os
 import sys
 import json
 import sqlite3
-from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, "data", "xmt.db")

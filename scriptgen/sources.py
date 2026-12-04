@@ -10,7 +10,6 @@ import re
 import sys
 import time
 import json
-import shutil
 import subprocess
 import requests
 
@@ -565,7 +564,6 @@ class RedFoxExtractor:
         return path
 
     def _extract_audio(self, video_path):
-        tmp_dir = os.path.dirname(video_path)
         audio_path = os.path.splitext(video_path)[0] + ".wav"
         cmd = ["ffmpeg", "-y", "-i", video_path, "-vn", "-ac", "1", "-ar", "16000", "-f", "wav", audio_path]
         try:

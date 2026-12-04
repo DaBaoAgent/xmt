@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 """综合探测：抖音号 → sec_uid/昵称/作品列表。多路并行尝试。"""
 import io
-import json
 import os
 import re
 import sys

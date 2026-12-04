@@ -15,7 +15,6 @@ import json
 import hashlib
 import argparse
 from collections import defaultdict
-from datetime import datetime
 
 import db
 from analytics import clean_title

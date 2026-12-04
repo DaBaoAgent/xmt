@@ -6,8 +6,6 @@
     python -m collectors.hot --platform douyin
 """
 import os
-import json
-import time
 import argparse
 import warnings
 

@@ -8,7 +8,7 @@
   pad(s, width, align)     按显示宽度补齐 / 右对齐 / 居中
   fmt_num(n)               中文数字：万 / 亿 / 千分位
   fmt_delta(n)             带符号的增量：+1.2万 / -3
-  fmt_pct(x)               百分比：+12.3% / — 
+  fmt_pct(x)               百分比：+12.3% / —
   fmt_ratio(x)             小数比率（保留位数可调）
   render_table(...)        生成对齐的中文纯文本表格
   parse_date(s)            "YYYY-MM-DD" -> date

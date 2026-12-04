@@ -81,7 +81,7 @@ def load_styles():
     except Exception:
         return list(_FALLBACK_STYLES)
 
-    styles, cur, buf = [], None, []
+    styles = []
     blocks = re.split(r"\n(?=####\s)", text)
     for blk in blocks:
         m = re.match(r"####\s*([A-J]\d)\s*([^（(]+)[（(]([^）)]*)[）)]", blk.strip())
